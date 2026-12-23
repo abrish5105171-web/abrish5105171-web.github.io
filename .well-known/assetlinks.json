@@ -3,7 +3,7 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.abrish5105171_web.twa",
-    "sha256_cert_fingerprints": ["5C:E9:34:75:B0:00:A8:6F:36:1B:06:E0:1D:A4:2E:04:39:44:45:C0:3C:FD:80:2A:BC:88:97:36:0F:DB:02:9E"]
+    "sha256_cert_fingerprints": ["F5:FC:F2:94:A4:C7:BD:47:38:1B:26:C4:85:E9:DF:1C:54:31:69:56:3D:D6:9C:0A:78:36:27:2C:08:6F:10:83"]
   }
 },
 {
@@ -11,6 +11,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "com.umais.khataserver",
-    "sha256_cert_fingerprints": ["95:F9:80:52:95:B1:AF:94:2A:71:F4:62:1A:C4:87:71:73:CB:9A:08:8E:69:BB:6F:9F:BC:55:A2:08:2A:8D:BF"]
+    "sha256_cert_fingerprints": ["87:89:43:D3:00:F0:1A:7B:95:9A:39:DC:72:09:43:C0:18:4B:06:E3:FF:72:45:0D:73:B2:34:61:8B:F7:E5:9A"]
   }
 }]
