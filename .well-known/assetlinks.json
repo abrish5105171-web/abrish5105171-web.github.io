@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.abrish5105171_web.twa",
+    "sha256_cert_fingerprints": ["5C:E9:34:75:B0:00:A8:6F:36:1B:06:E0:1D:A4:2E:04:39:44:45:C0:3C:FD:80:2A:BC:88:97:36:0F:DB:02:9E"]
+  }
+}]
