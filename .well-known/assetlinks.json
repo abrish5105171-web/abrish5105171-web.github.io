@@ -13,4 +13,20 @@
     "package_name": "com.umais.khataserver",
     "sha256_cert_fingerprints": ["87:89:43:D3:00:F0:1A:7B:95:9A:39:DC:72:09:43:C0:18:4B:06:E3:FF:72:45:0D:73:B2:34:61:8B:F7:E5:9A"]
   }
+},
+{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.umais.digikhata",
+    "sha256_cert_fingerprints": ["A4:D6:AA:77:CE:B9:97:79:1C:E9:78:EF:64:C1:2C:BB:61:B3:CA:A3:11:61:A2:79:8B:C0:0D:EC:42:3B:F6:BC"]
+  }
+},
+{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.umais.karigarkhata",
+    "sha256_cert_fingerprints": ["3C:C2:9D:92:2A:50:1D:A0:D6:CB:EC:3B:01:29:FF:41:B9:B6:A1:8A:A9:EA:D7:08:40:DD:C8:6B:07:23:39:86"]
+  }
 }]
